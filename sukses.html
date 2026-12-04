@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h2>Pemesanan Berhasil</h2><p>Kode booking: <b>{{kode}}</b></p><p>{{nama}} — Kursi {{kursi}} — {{jadwal.tanggal}} {{jadwal.jam_berangkat}} — {{jadwal.lokasi_asal}} &rarr; {{jadwal.lokasi_tujuan}}</p><p>Simpan kode ini untuk cek / batalkan reservasi.</p><a class="btn" href="/cek">Cek Reservasi</a>{% endblock %}
